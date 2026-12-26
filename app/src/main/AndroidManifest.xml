@@ -3,6 +3,7 @@
     <application
         android:allowBackup="false"
         android:label="DRX Organizer"
+        android:icon="@drawable/ic_drx"
         android:theme="@style/AppTheme">
         <activity
             android:name=".MainActivity"
